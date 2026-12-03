@@ -75,4 +75,4 @@ See [`ab_test_design.md`](ab_test_design.md). In brief: randomise first-time hom
 ## Author
 
 **Shashank Chaudhary** [IIT(BHU),Varanasi]
-[LinkedIn](www.linkedin.com/in/shashank-chaudhary-6a2632166) · Bengaluru, India
+[LinkedIn](https://www.linkedin.com/in/shashank-chaudhary-6a2632166) · Bengaluru, India
