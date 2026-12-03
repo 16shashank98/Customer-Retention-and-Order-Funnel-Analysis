@@ -61,7 +61,7 @@ See [`ab_test_design.md`](ab_test_design.md). In brief: randomise first-time hom
 
 1. Download the dataset from Kaggle (link above).
 2. Import the CSVs into SQL Server and rename the tables: `orders`, `customers`, `items`, `reviews`, `products`, `category_translation`.
-3. Run the files in `sql/` in numeric order.
+3. Run the SQL files in numeric order.
 4. Open `dashboard/retention_dashboard.pbix` in Power BI Desktop (Windows) and point it at the CSVs.
 
 ## Limitations
