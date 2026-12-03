@@ -42,12 +42,12 @@ See [`ab_test_design.md`](ab_test_design.md). In brief: randomise first-time hom
 | Step | What I did | File |
 |---|---|---|
 | 1 | Explored the data and checked date ranges and order statuses | [sql_01_explore.sql](sql_01_explore.sql) |
-| 2 | Built the order fulfilment funnel | `sql_02_funnel.sql` |
-| 3 | Measured repeat purchase using `customer_unique_id` | `sql_03_repeat_rate.sql` |
-| 4 | Built cohort retention tables | `sql/04_cohorts.sql` |
-| 5 | Tested repeat rate by first-order review score | `sql_05_review_score.sql` |
-| 6 | Tested repeat rate by first-order product category | `sql_06_category.sql` |
-| 7 | Tested repeat rate by late vs on-time delivery | `sql_07_late_delivery.sql` |
+| 2 | Built the order fulfilment funnel | [sql_02_funnel.sql](sql_02_funnel) |
+| 3 | Measured repeat purchase using `customer_unique_id` | [sql_03_repeat_rate.sql](sql_03_repeat_rate) |
+| 4 | Built cohort retention tables | [sql_04_cohorts.sql](sql_04_cohorts) |
+| 5 | Tested repeat rate by first-order review score | [sql_05_review_score.sql](sql_05_review_score) |
+| 6 | Tested repeat rate by first-order product category | [sql_06_category.sql](sql_06_category) |
+| 7 | Tested repeat rate by late vs on-time delivery | [sql_07_late_delivery.sql](sql_07_late_delivery) |
 
 **Data handling notes**
 - `customer_id` is generated per order, so customers are identified by `customer_unique_id`.
