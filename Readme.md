@@ -41,7 +41,7 @@ See [`ab_test_design.md`](ab_test_design.md). In brief: randomise first-time hom
 
 | Step | What I did | File |
 |---|---|---|
-| 1 | Explored the data and checked date ranges and order statuses | `sql_01_explore.sql` |
+| 1 | Explored the data and checked date ranges and order statuses | [sql_01_explore.sql](Olist-SQL/sql_01_explore) |
 | 2 | Built the order fulfilment funnel | `sql_02_funnel.sql` |
 | 3 | Measured repeat purchase using `customer_unique_id` | `sql_03_repeat_rate.sql` |
 | 4 | Built cohort retention tables | `sql/04_cohorts.sql` |
