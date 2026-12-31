@@ -5,7 +5,9 @@
 **Tools:** SQL (SQL Server), Power BI  
 **Data:** [Olist Brazilian E-Commerce Public Dataset (Kaggle)](https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce), about 99K orders placed 2016-2018
 
-[Dashboard]
+[Power BI dashboard (.pbix)](dashboard/Olist_retention_dashboard.pbix)
+![Dashboard_page_1](dashboard/dashboard_page_1.png)
+![Dashboard_page_2](dashboard/dashboard_page_2.png)
 
 ---
 
